@@ -1,0 +1,35 @@
+body{
+    background-color: black;
+    color: white;
+}
+h1{
+    color: seagreen;
+    text-align: center;
+}
+div{
+    text-align: center;
+    padding:50px;
+}
+button{
+    width: 200px;
+    margin: 5px;
+    padding-inline: 50px;
+    color: dodgerblue;
+    font-weight:800;
+    background-color: transparent;
+    border: 3px solid dodgerblue;
+    border-radius: 100px;
+    text-transform: uppercase;
+}
+button:hover{
+box-shadow: 0 0 10px 0 dodgerblue inset, 0 0 20px 0 dodgerblue;
+border:3px solid aqua ;
+}
+button:active{
+box-shadow: 0 0 10px 0 dodgerblue inset, 0 0 20px dodgerblue;
+border: 3px solid red;
+}
+button:focus{
+    box-shadow: 0 0 30px 0 blue inset,  0 0 25px 0 seagreen;
+    border:3px solid orange;
+}

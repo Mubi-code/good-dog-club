@@ -1,0 +1,21 @@
+
+body {
+    background-color: #f5f7fa;
+    font-family: Arial, sans-serif;
+}
+
+.service-card {
+    background-color: white;
+    height: 100%;
+    transition: 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1) !important;
+}
+
+.service-card p {
+    color: #666;
+    line-height: 1.7;
+}

@@ -1,0 +1,11 @@
+# Local dependencies and environment settings
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Deployment and operating-system files
+.vercel/
+.DS_Store
+Thumbs.db
+Desktop.ini
